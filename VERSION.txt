@@ -1,0 +1,6 @@
+PawCare+
+Build: Dribbble-inspired Photo-Rich CustomTkinter Workspace
+Release: 2026-12-16
+GUI toolkit: CustomTkinter (tkinter.Canvas is used only for revenue chart drawing)
+Photo assets: local JPG files loaded with Pillow / CTkImage; offline-compatible.
+Navigation fix: retain the persistent CTkScrollableFrame and use valid CTkButton border colors.
